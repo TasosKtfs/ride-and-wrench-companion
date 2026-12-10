@@ -388,10 +388,12 @@ function FullSite() {
         <div className="mx-auto grid max-w-6xl gap-10 px-6 py-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <div className="flex items-center gap-3">
-              <img src={LOGO} alt="RideMind" width={44} height={44} className="h-11 w-11 rounded-xl" />
-              <span className="font-display text-2xl font-black italic">RIDE<span className="text-primary">MIND</span></span>
+              <img src={LOGO} alt="RideMind" width={44} height={44} className="h-11 w-11 shrink-0 rounded-xl" />
+              <div>
+                <span className="block font-display text-2xl font-black italic leading-none">RIDE<span className="text-primary">MIND</span></span>
+                <p className="mt-1.5 text-sm text-muted-foreground">{c.footer}</p>
+              </div>
             </div>
-            <p className="mt-3 text-sm text-muted-foreground">{c.footer}</p>
           </div>
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">{c.legal}</p>
