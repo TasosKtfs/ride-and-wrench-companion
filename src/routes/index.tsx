@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
-import { Route as RouteIcon, Fuel, Wrench, Gauge, Users, Play, Apple, CloudSun, Target, MapPin, Mail, Search, MessageCircle, Bell, ShieldCheck, Check, Music2 } from "lucide-react";
+import { Route as RouteIcon, Fuel, Wrench, Gauge, Users, Play, Apple, CloudSun, Target, MapPin, Mail, Search, MessageCircle, Bell, ShieldCheck, Check, Music2, Headphones } from "lucide-react";
 import hero from "@/assets/hero-ride.jpg";
 
 export const Route = createFileRoute("/")({
@@ -21,6 +21,7 @@ type Lang = "el" | "en" | "es";
 const EMAIL = "info@ridemind.eu";
 const INSTAGRAM = "https://www.instagram.com/ridemind.eu";
 const TIKTOK = "https://www.tiktok.com/@ridemind.eu";
+const SPOTIFY = "https://open.spotify.com/track/0AfzNevcBXTFryGt7bMdPa";
 const LOGO = "/icon-192.png";
 const PLAY_STORE = "https://play.google.com/store/apps/details?id=gr.ridemind.app";
 const APP_STORE = "https://apps.apple.com/app/id6842611079";
@@ -420,6 +421,10 @@ function FullSite() {
               <a href={TIKTOK} target="_blank" rel="noopener noreferrer" aria-label="TikTok @ridemind.eu" title="TikTok"
                 className="inline-grid h-11 w-11 place-items-center rounded-full border border-border text-primary transition-colors hover:bg-primary hover:text-primary-foreground">
                 <Music2 className="h-[22px] w-[22px]" aria-hidden="true" />
+              </a>
+              <a href={SPOTIFY} target="_blank" rel="noopener noreferrer" aria-label="Spotify" title="Spotify"
+                className="inline-grid h-11 w-11 place-items-center rounded-full border border-border text-primary transition-colors hover:bg-primary hover:text-primary-foreground">
+                <Headphones className="h-[22px] w-[22px]" aria-hidden="true" />
               </a>
             </div>
           </div>
