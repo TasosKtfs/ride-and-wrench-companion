@@ -40,7 +40,7 @@ const t = {
     stats: ["Συνολικά χιλιόμετρα", "ανά 100 km", "κόστος / km"],
     what: "Τι κάνει το RideMind",
     h2a: "Όλη η μηχανή σου,",
-    h2b: "στην τσέπη σου.",
+    h2b: "σε ένα app.",
     features: [
       ["Καταγραφή βόλτας", "Διαδρομή, χιλιόμετρα, ταχύτητα και κλίση. Κάθε βόλτα αποθηκεύεται με GPS, και η ανίχνευση πτώσης με SOS είναι πάντα δωρεάν."],
       ["Κατανάλωση καυσίμου", "Καταχώρησε γεμίσματα και δες πραγματική κατανάλωση, αυτονομία και κόστος ανά χιλιόμετρο."],
@@ -91,7 +91,7 @@ const t = {
     stats: ["Total kilometres", "per 100 km", "cost / km"],
     what: "What RideMind does",
     h2a: "Your whole bike,",
-    h2b: "in your pocket.",
+    h2b: "in one app.",
     features: [
       ["Ride tracking", "Route, distance, speed and lean angle. Every ride is saved with GPS, and SOS crash detection is always free."],
       ["Fuel consumption", "Log fill-ups and see real consumption, range and cost per kilometre."],
@@ -142,7 +142,7 @@ const t = {
     stats: ["Kilómetros totales", "por 100 km", "coste / km"],
     what: "Qué hace RideMind",
     h2a: "Toda tu moto,",
-    h2b: "en tu bolsillo.",
+    h2b: "en una sola app.",
     features: [
       ["Registro de rutas", "Ruta, kilómetros, velocidad e inclinación. Cada salida se guarda con GPS, y la detección de caídas con SOS es siempre gratis."],
       ["Consumo de combustible", "Registra repostajes y ve el consumo real, la autonomía y el coste por kilómetro."],
