@@ -1,15 +1,15 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
-import { Route as RouteIcon, Fuel, Wrench, Gauge, Users, Play, Apple, CloudSun, Target, MapPin, Mail, Search, MessageCircle, Bell, ShieldCheck, Check, Music2, Headphones } from "lucide-react";
+import { Route as RouteIcon, Fuel, Wrench, Gauge, Play, Apple, CloudSun, Target, Mail, Check, Music2, Headphones } from "lucide-react";
 import hero from "@/assets/hero-ride.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "RideMind — Ο ψηφιακός συνοδηγός του μοτοσικλετιστή" },
-      { name: "description", content: "Καταγραφή βόλτας, καύσιμα, services, καιρός 10 ημερών, σύνδεση OBD και η Παρέα για να οργανώνεις βόλτες με άλλους αναβάτες." },
+      { name: "description", content: "Καταγραφή βόλτας, καύσιμα, services, καιρός 10 ημερών, σύνδεση OBD και προσωπικό garage για τη μηχανή σου." },
       { property: "og:title", content: "RideMind — Ο συνοδηγός σου" },
-      { property: "og:description", content: "Βόλτες, καύσιμα, services, OBD και Παρέα σε μία εφαρμογή." },
+      { property: "og:description", content: "Βόλτες, καύσιμα, services και OBD σε μία εφαρμογή." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -31,7 +31,7 @@ const t = {
     download: "Κατέβασε",
     tagline: "Ο ψηφιακός συνοδηγός σου",
     h1: "Οδήγα. Εμείς κρατάμε τα υπόλοιπα.",
-    sub: "Βόλτες, καύσιμα, services, καιρός και ζωντανά δεδομένα κινητήρα μέσω OBD. Και η Παρέα σου για να οργανώνετε βόλτες μαζί.",
+    sub: "Βόλτες, καύσιμα, services, καιρός και ζωντανά δεδομένα κινητήρα μέσω OBD.",
     android: "Κατέβασε για Android",
     ios: "Κατέβασε για iOS",
     weather: "Καιρός 10 ημερών, με βαθμό για κάθε ώρα βόλτας",
@@ -49,22 +49,11 @@ const t = {
       ["Καιρός για βόλτα", "Πρόγνωση 10 ημερών με βαθμό για κάθε ώρα, ώστε να διαλέγεις πότε αξίζει να βγεις."],
       ["Η εβδομάδα σου", "Εβδομαδιαίος στόχος και κάρτα «Η εβδομάδα μου» για να μοιραστείς τα χιλιόμετρά σου σε Story."],
     ],
-    crewBadge: "Για αναβάτες 18+",
-    socialTitle: "RideMind Παρέα",
-    socialText: "Φτιάξε προφίλ, βρες αναβάτες στον νομό σου και οργάνωσε βόλτες με την παρέα σου, χωρίς να βγαίνεις από την εφαρμογή.",
-    crewItems: [
-      ["Παρέες", "Κλειστές με κωδικό πρόσκλησης ή ανοιχτές για αναβάτες του νομού σου."],
-      ["Βόλτες", "Σημείο συνάντησης, προορισμός, καιρός και κατηγορία (χαλαρή, off-road, touring). Όλοι απαντούν «Έρχομαι» ή «Ίσως»."],
-      ["Βρες αναβάτες", "Αναζήτηση στον νομό σου. Εμφανίζεσαι μόνο αν το επιτρέψεις εσύ."],
-      ["Μηνύματα φίλων", "Συνομιλία μεταξύ φίλων. Τα μηνύματα σβήνονται αυτόματα μετά από 7 ημέρες."],
-      ["Ειδοποιήσεις", "Για αιτήματα φιλίας, νέες βόλτες και ακυρώσεις."],
-      ["Ασφάλεια κοινότητας", "Αναφορά και αποκλεισμός χρήστη, και πλήρης διαγραφή του προφίλ σου όποτε θέλεις."],
-    ],
     proLabel: "RideMind Pro",
     proTitle: "Ένα Pro, μία φορά.",
     proText: "7,29 € εφάπαξ, με 3 ημέρες δωρεάν δοκιμή. Χωρίς συνδρομή.",
     proFree: "Δωρεάν",
-    proFreeItems: ["5 αποθηκευμένες βόλτες τον μήνα", "Μία μηχανή στο garage", "Καύσιμα, services, υπενθυμίσεις και καιρός", "SOS, ανίχνευση πτώσης και Παρέα"],
+    proFreeItems: ["5 αποθηκευμένες βόλτες τον μήνα", "Μία μηχανή στο garage", "Καύσιμα, services, υπενθυμίσεις και καιρός", "SOS, ανίχνευση πτώσης και κάρτα ανάγκης"],
     proPro: "Pro",
     proProItems: ["Σύνδεση OBD και όλα τα όργανα", "Απεριόριστες βόλτες και γράφημα βόλτας", "Πολλές μηχανές", "Backup στο cloud"],
     contact: "Επικοινωνία",
@@ -82,7 +71,7 @@ const t = {
     download: "Download",
     tagline: "Your digital co-rider",
     h1: "You ride. We handle the rest.",
-    sub: "Rides, fuel, services, weather and live engine data via OBD. Plus your Crew, to organise rides together.",
+    sub: "Rides, fuel, services, weather and live engine data via OBD.",
     android: "Download for Android",
     ios: "Download for iOS",
     weather: "10-day weather, with a score for every riding hour",
@@ -100,22 +89,11 @@ const t = {
       ["Riding weather", "A 10-day forecast with a score for every hour, so you can pick the best time to ride."],
       ["Your week", "A weekly goal and a «My week» card to share your kilometres as a Story."],
     ],
-    crewBadge: "For riders 18+",
-    socialTitle: "RideMind Crew",
-    socialText: "Create a profile, find riders in your area and organise rides with your crew, without leaving the app.",
-    crewItems: [
-      ["Crews", "Closed with an invite code, or open to riders in your area."],
-      ["Rides", "Meeting point, destination, weather and category (relaxed, off-road, touring). Everyone replies «I'm coming» or «Maybe»."],
-      ["Find riders", "Search your area. You only appear if you allow it."],
-      ["Friend messages", "Chat between friends. Messages are deleted automatically after 7 days."],
-      ["Notifications", "For friend requests, new rides and cancellations."],
-      ["Community safety", "Report and block users, and fully delete your profile whenever you want."],
-    ],
     proLabel: "RideMind Pro",
     proTitle: "One Pro, one payment.",
     proText: "€7.29 one-time, with a 3-day free trial. No subscription.",
     proFree: "Free",
-    proFreeItems: ["5 saved rides per month", "One bike in the garage", "Fuel, services, reminders and weather", "SOS, crash detection and Crew"],
+    proFreeItems: ["5 saved rides per month", "One bike in the garage", "Fuel, services, reminders and weather", "SOS, crash detection and emergency card"],
     proPro: "Pro",
     proProItems: ["OBD connection and all gauges", "Unlimited rides and ride chart", "Multiple bikes", "Cloud backup"],
     contact: "Contact",
@@ -133,7 +111,7 @@ const t = {
     download: "Descargar",
     tagline: "Tu copiloto digital",
     h1: "Tú conduces. Nosotros nos encargamos del resto.",
-    sub: "Rutas, combustible, mantenimientos, tiempo y datos del motor en vivo vía OBD. Y tu Grupo, para organizar salidas juntos.",
+    sub: "Rutas, combustible, mantenimientos, tiempo y datos del motor en vivo vía OBD.",
     android: "Descargar para Android",
     ios: "Descargar para iOS",
     weather: "Tiempo a 10 días, con una nota para cada hora de salida",
@@ -151,22 +129,11 @@ const t = {
       ["Tiempo para rodar", "Previsión a 10 días con una nota para cada hora, para elegir cuándo salir."],
       ["Tu semana", "Un objetivo semanal y la tarjeta «Mi semana» para compartir tus kilómetros en una Story."],
     ],
-    crewBadge: "Para moteros de 18+",
-    socialTitle: "RideMind Grupo",
-    socialText: "Crea tu perfil, encuentra moteros de tu zona y organiza salidas con tu grupo sin salir de la app.",
-    crewItems: [
-      ["Grupos", "Cerrados con código de invitación, o abiertos a los moteros de tu zona."],
-      ["Salidas", "Punto de encuentro, destino, tiempo y categoría (tranquila, off-road, touring). Todos responden «Voy» o «Quizá»."],
-      ["Encuentra moteros", "Búsqueda en tu zona. Solo apareces si tú lo permites."],
-      ["Mensajes entre amigos", "Chat entre amigos. Los mensajes se borran automáticamente a los 7 días."],
-      ["Notificaciones", "Para solicitudes de amistad, nuevas salidas y cancelaciones."],
-      ["Seguridad de la comunidad", "Denunciar y bloquear usuarios, y borrar tu perfil por completo cuando quieras."],
-    ],
     proLabel: "RideMind Pro",
     proTitle: "Un Pro, un solo pago.",
     proText: "7,29 € pago único, con 3 días de prueba gratis. Sin suscripción.",
     proFree: "Gratis",
-    proFreeItems: ["5 salidas guardadas al mes", "Una moto en el garaje", "Combustible, mantenimiento, recordatorios y tiempo", "SOS, detección de caídas y Grupo"],
+    proFreeItems: ["5 salidas guardadas al mes", "Una moto en el garaje", "Combustible, mantenimiento, recordatorios y tiempo", "SOS, detección de caídas y tarjeta de emergencia"],
     proPro: "Pro",
     proProItems: ["Conexión OBD y todos los indicadores", "Salidas ilimitadas y gráfico de salida", "Varias motos", "Copia de seguridad en la nube"],
     contact: "Contacto",
@@ -188,15 +155,6 @@ const statValues = [
   { value: "0,27", unit: "€" },
 ];
 const icons = [RouteIcon, Fuel, Wrench, Gauge, CloudSun, Target];
-// Το ίδιο εικονίδιο «Παρέα» με την κάρτα της εφαρμογής
-function CrewIcon({ className }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
-      <circle cx="9" cy="8" r="3.5" /><path d="M2.5 20a6.5 6.5 0 0 1 13 0" /><circle cx="17" cy="9" r="2.8" /><path d="M16 14.2a5.5 5.5 0 0 1 5.5 5.8" />
-    </svg>
-  );
-}
-const crewIcons = [Users, MapPin, Search, MessageCircle, Bell, ShieldCheck];
 
 // Σελίδα «Έρχεται σύντομα»: για να επιστρέψει αυτή αντί της κανονικής σελίδας, COMING_SOON = true.
 const COMING_SOON = false;
@@ -322,35 +280,6 @@ function FullSite() {
               </div>
             );
           })}
-        </div>
-      </section>
-
-      <section id="crew" className="mx-auto max-w-6xl px-6 pb-16">
-        <div className="rounded-3xl border border-[#ff7a1a]/50 bg-[#181b22] p-8 text-[#f2f3f5] md:p-10">
-          <div className="flex flex-col gap-6 md:flex-row md:items-center">
-            <div className="inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#ff7a1a] text-[#111]">
-              <CrewIcon className="h-7 w-7" />
-            </div>
-            <div>
-              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#ff9a4d]">{c.crewBadge}</span>
-              <h3 className="mt-1 font-display text-2xl font-black italic">{c.socialTitle}</h3>
-              <p className="mt-2 max-w-2xl text-[#a3a9b5]">{c.socialText}</p>
-            </div>
-          </div>
-          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {c.crewItems.map(([title, text], i) => {
-              const Icon = crewIcons[i] ?? CrewIcon;
-              return (
-                <div key={i} className="rounded-2xl border border-[#2a2f3a] bg-[#11141a] p-5">
-                  <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#ff7a1a]/15 text-[#ff9a4d]">
-                    <Icon className="h-5 w-5" />
-                  </div>
-                  <h4 className="font-display text-lg font-bold italic">{title}</h4>
-                  <p className="mt-1 text-sm text-[#a3a9b5]">{text}</p>
-                </div>
-              );
-            })}
-          </div>
         </div>
       </section>
 
