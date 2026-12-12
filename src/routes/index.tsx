@@ -157,7 +157,7 @@ const statValues = [
 const icons = [RouteIcon, Fuel, Wrench, Gauge, CloudSun, Target];
 
 // Σελίδα «Έρχεται σύντομα»: για να επιστρέψει αυτή αντί της κανονικής σελίδας, COMING_SOON = true.
-const COMING_SOON = false;
+const COMING_SOON = true;
 
 function ComingSoon() {
   return (
