@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
-import { Route as RouteIcon, Fuel, Wrench, Gauge, Play, Apple, CloudSun, ShieldCheck, Mail, Check, Music2, Headphones } from "lucide-react";
+import { Route as RouteIcon, Fuel, Wrench, Gauge, Play, Apple, CloudSun, ShieldCheck, MapPin, Mail, Check, Music2, Headphones } from "lucide-react";
 import hero from "@/assets/hero-ride.jpg";
 
 export const Route = createFileRoute("/")({
@@ -48,6 +48,7 @@ const t = {
       ["Σύνδεση OBD", "Ζωντανά όργανα για στροφές, θερμοκρασίες, μπαταρία και κωδικούς βλαβών, με συμβατό αντάπτορα OBD, για πλήρη εικόνα του κινητήρα. Στο Pro."],
       ["Καιρός για βόλτα", "Πρόγνωση 10 ημερών με βαθμό για κάθε ώρα, ώστε να διαλέγεις πότε αξίζει να βγεις."],
       ["Ο έλεγχος της μηχανής σου", "Μετά από κάθε έλεγχο OBD βλέπεις με μια ματιά αν όλα είναι εντάξει: κωδικούς βλάβης, λυχνία κινητήρα, μπαταρία, ελέγχους εκπομπών και χιλιόμετρα ECU, με αναλυτική αναφορά. Στο Pro."],
+      ["Πάρκαρα", "Πάτα «Πάρκαρα» και η εφαρμογή αποθηκεύει τη θέση της μηχανής σου, με προαιρετική σημείωση, π.χ. όροφο ή οδό. Όταν τη χρειαστείς, ανοίγεις τον χάρτη και πας κατευθείαν."],
     ],
     proLabel: "RideMind Pro",
     proTitle: "Ένα Pro, μία φορά.",
@@ -88,6 +89,7 @@ const t = {
       ["OBD connection", "Live gauges for RPM, temperatures, battery and fault codes, with a compatible OBD adapter, for a full picture of the engine. In Pro."],
       ["Riding weather", "A 10-day forecast with a score for every hour, so you can pick the best time to ride."],
       ["Your bike check", "After every OBD check, see at a glance whether all is well: fault codes, engine light, battery, emissions checks and ECU mileage, with a detailed report. In Pro."],
+      ["Park my bike", "Tap «Parked» and the app saves your bike's location with an optional note, like the level or the street. When you need it, open the map and go straight to it."],
     ],
     proLabel: "RideMind Pro",
     proTitle: "One Pro, one payment.",
@@ -128,6 +130,7 @@ const t = {
       ["Conexión OBD", "Indicadores en vivo de RPM, temperaturas, batería y códigos de avería, con un adaptador OBD compatible, para ver todo el motor. En Pro."],
       ["Tiempo para rodar", "Previsión a 10 días con una nota para cada hora, para elegir cuándo salir."],
       ["El chequeo de tu moto", "Tras cada chequeo OBD ves de un vistazo si todo está bien: códigos de avería, testigo del motor, batería, comprobaciones de emisiones y kilometraje de la ECU, con un informe detallado. En Pro."],
+      ["Aparcamiento", "Pulsa «Aparqué» y la app guarda la ubicación de tu moto, con una nota opcional, como la planta o la calle. Cuando la necesites, abre el mapa y ve directo a ella."],
     ],
     proLabel: "RideMind Pro",
     proTitle: "Un Pro, un solo pago.",
@@ -154,7 +157,7 @@ const statValues = [
   { value: "2,6", unit: "L" },
   { value: "0,27", unit: "€" },
 ];
-const icons = [RouteIcon, Fuel, Wrench, Gauge, CloudSun, ShieldCheck];
+const icons = [RouteIcon, Fuel, Wrench, Gauge, CloudSun, ShieldCheck, MapPin];
 
 // Σελίδα «Έρχεται σύντομα»: για να επιστρέψει αυτή αντί της κανονικής σελίδας, COMING_SOON = true.
 const COMING_SOON = true;
@@ -271,7 +274,7 @@ function FullSite() {
           {c.features.map(([title, text], i) => {
             const Icon = icons[i] ?? RouteIcon;
             return (
-              <div key={i} className="card-stat p-8 transition-colors hover:border-primary/60">
+              <div key={i} className={`card-stat p-8 transition-colors hover:border-primary/60 ${i === c.features.length - 1 && c.features.length % 2 === 1 ? "sm:col-span-2" : ""}`}>
                 <div className="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary/15 text-primary">
                   <Icon className="h-6 w-6" />
                 </div>
