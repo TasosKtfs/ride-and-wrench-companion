@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
-import { Route as RouteIcon, Fuel, Wrench, Gauge, Play, Apple, CloudSun, Target, Mail, Check, Music2, Headphones } from "lucide-react";
+import { Route as RouteIcon, Fuel, Wrench, Gauge, Play, Apple, CloudSun, ShieldCheck, Mail, Check, Music2, Headphones } from "lucide-react";
 import hero from "@/assets/hero-ride.jpg";
 
 export const Route = createFileRoute("/")({
@@ -47,7 +47,7 @@ const t = {
       ["Garage & υπενθυμίσεις", "Κάθε service με εργασίες, ανταλλακτικά και έξοδα, και υπενθυμίσεις για ΚΤΕΟ, τέλη κυκλοφορίας, ασφάλεια και service."],
       ["Σύνδεση OBD", "Ζωντανά όργανα για στροφές, θερμοκρασίες, μπαταρία και κωδικούς βλαβών, με συμβατό αντάπτορα OBD, για πλήρη εικόνα του κινητήρα. Στο Pro."],
       ["Καιρός για βόλτα", "Πρόγνωση 10 ημερών με βαθμό για κάθε ώρα, ώστε να διαλέγεις πότε αξίζει να βγεις."],
-      ["Η εβδομάδα σου", "Εβδομαδιαίος στόχος και κάρτα «Η εβδομάδα μου» για να μοιραστείς τα χιλιόμετρά σου σε Story."],
+      ["Ο έλεγχος της μηχανής σου", "Μετά από κάθε έλεγχο OBD βλέπεις με μια ματιά αν όλα είναι εντάξει: κωδικούς βλάβης, λυχνία κινητήρα, μπαταρία, ελέγχους εκπομπών και χιλιόμετρα ECU, με αναλυτική αναφορά. Στο Pro."],
     ],
     proLabel: "RideMind Pro",
     proTitle: "Ένα Pro, μία φορά.",
@@ -87,7 +87,7 @@ const t = {
       ["Garage & reminders", "Every service with work done, parts and costs, plus reminders for inspection, road tax, insurance and servicing."],
       ["OBD connection", "Live gauges for RPM, temperatures, battery and fault codes, with a compatible OBD adapter, for a full picture of the engine. In Pro."],
       ["Riding weather", "A 10-day forecast with a score for every hour, so you can pick the best time to ride."],
-      ["Your week", "A weekly goal and a «My week» card to share your kilometres as a Story."],
+      ["Your bike check", "After every OBD check, see at a glance whether all is well: fault codes, engine light, battery, emissions checks and ECU mileage, with a detailed report. In Pro."],
     ],
     proLabel: "RideMind Pro",
     proTitle: "One Pro, one payment.",
@@ -127,7 +127,7 @@ const t = {
       ["Garaje y recordatorios", "Cada revisión con trabajos, recambios y gastos, y recordatorios de ITV, impuesto, seguro y mantenimiento."],
       ["Conexión OBD", "Indicadores en vivo de RPM, temperaturas, batería y códigos de avería, con un adaptador OBD compatible, para ver todo el motor. En Pro."],
       ["Tiempo para rodar", "Previsión a 10 días con una nota para cada hora, para elegir cuándo salir."],
-      ["Tu semana", "Un objetivo semanal y la tarjeta «Mi semana» para compartir tus kilómetros en una Story."],
+      ["El chequeo de tu moto", "Tras cada chequeo OBD ves de un vistazo si todo está bien: códigos de avería, testigo del motor, batería, comprobaciones de emisiones y kilometraje de la ECU, con un informe detallado. En Pro."],
     ],
     proLabel: "RideMind Pro",
     proTitle: "Un Pro, un solo pago.",
@@ -154,7 +154,7 @@ const statValues = [
   { value: "2,6", unit: "L" },
   { value: "0,27", unit: "€" },
 ];
-const icons = [RouteIcon, Fuel, Wrench, Gauge, CloudSun, Target];
+const icons = [RouteIcon, Fuel, Wrench, Gauge, CloudSun, ShieldCheck];
 
 // Σελίδα «Έρχεται σύντομα»: για να επιστρέψει αυτή αντί της κανονικής σελίδας, COMING_SOON = true.
 const COMING_SOON = true;
